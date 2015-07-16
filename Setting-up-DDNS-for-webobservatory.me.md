@@ -23,3 +23,18 @@ Now try running noipy to update your subdomain. Replace {YOUR_SUBDOMAIN} with th
     noipy -n {YOUR_SUBDOMAIN}.webobservatory.me --provider wo
 
 You should receive the message `SUCCESS: DNS hostname successfully updated.`. If you are behind a home router you might need to do a port forwarding of which [portforward.com](http://portforward.com/) is the recommended resource for many different routers.
+
+The last task is to setup a cronjob to periodically run the update every 5 minutes to update your ip.
+
+    crontab -e
+
+Add the following text at the bottom of the file. Replace {YOUR_SUBDOMAIN} with the subdomain tied to your API Key.
+
+    */5 * * * * noipy -n {YOUR_SUBDOMAIN}.webobservatory.me --provider wo
+
+Save the file and exit the editor. If its nano, Ctrl+X to exit and type `Y` to save. 
+To check if your job has been successfully registered in CRON, type:
+
+    crontab -l
+
+It should display the line that you just entered. Your DDNS is all setup now!
