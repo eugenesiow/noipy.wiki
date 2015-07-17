@@ -1,1 +1,1 @@
-Welcome to the noipy wiki!
+[Setup DDNS](https://github.com/eugenesiow/noipy/wiki/Setting-up-DDNS-for-webobservatory.me) for webobservatory.me
