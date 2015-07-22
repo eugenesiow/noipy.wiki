@@ -1,3 +1,5 @@
+If you are looking to setup your Raspberry Pi to serve data on the webobservatory, you can look at this full [tutorial](https://github.com/eugenesiow/ldanalytics-PiSmartHome/wiki/Putting-Linked-Data-Raspberry-Pis'-on-a-Web-Observatory).
+
 On your Raspberry Pi or the system that you want to setup DDNS for webobservatory.me, download the noipy tool.
 
     git clone https://github.com/eugenesiow/noipy.git
